@@ -1,0 +1,15 @@
+{
+  "name": "ecom-api",
+  "version": "1.0.0",
+  "description": "REST API for e-commerce customer data plan (CRD, JSON Schema validation, conditional read)",
+  "type": "module",
+  "scripts": {
+    "start": "node ./app.js",
+    "dev": "node --watch ./app.js"
+  },
+  "dependencies": {
+    "ajv": "^8.17.1",
+    "ajv-formats": "^3.0.1",
+    "express": "^4.19.2"
+  }
+}
